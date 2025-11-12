@@ -25,7 +25,7 @@ as a demonstration and complete the styling for the .pizza class and individual 
     border: 10px solid saddlebrown; /* Crust (border) */
 
     /* TODO: Make the margin 20px - Margin represents the space between each pizza (element) */
-    margin: 20px
+    margin: 20px;
     width: 100px; /* Width of the content area */
     text-align: center; /* Centers the text */
 }
