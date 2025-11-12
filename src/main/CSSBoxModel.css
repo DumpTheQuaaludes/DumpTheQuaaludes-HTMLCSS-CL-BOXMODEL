@@ -34,6 +34,7 @@ as a demonstration and complete the styling for the .pizza class and individual 
     color: orange; /* The content color is orange - this is the word "Four Cheese" */
 
     /* TODO: Make the background-color yellow. This is the background of the content. */
+    background-color: yellow;
 }
 
 #pizza2 {
