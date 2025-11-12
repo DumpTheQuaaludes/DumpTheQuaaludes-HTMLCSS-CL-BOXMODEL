@@ -25,7 +25,7 @@ as a demonstration and complete the styling for the .pizza class and individual 
     border: 10px solid saddlebrown; /* Crust (border) */
 
     /* TODO: Make the margin 20px - Margin represents the space between each pizza (element) */
-
+    margin: 20px
     width: 100px; /* Width of the content area */
     text-align: center; /* Centers the text */
 }
@@ -40,7 +40,8 @@ as a demonstration and complete the styling for the .pizza class and individual 
 #pizza2 {
 
     /* TODO: Make the content color red - this is the word "Pepperoni" */
-    background-color: red;
+    color: red;
+    background-color: wheat;
 
     /* TODO: Make the border 5px solid saddlebrown - this represents a thin crust */
     border: 5px solid saddlebrown;
@@ -51,4 +52,5 @@ as a demonstration and complete the styling for the .pizza class and individual 
     /* TODO: You burnt the Veggie Pizza! Make the border black solid 10px - this represents the crust. */
     color: darkgreen;
     background-color: lightgreen;
+    border: 10px solid black;
 }
