@@ -40,10 +40,10 @@ as a demonstration and complete the styling for the .pizza class and individual 
 #pizza2 {
 
     /* TODO: Make the content color red - this is the word "Pepperoni" */
-
-    background-color: wheat;
+    background-color: red;
 
     /* TODO: Make the border 5px solid saddlebrown - this represents a thin crust */
+    border: 5px solid saddlebrown;
 }
 
 #pizza3 {
